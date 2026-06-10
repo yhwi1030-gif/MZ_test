@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 퍼스널 감성 유형 찾기</title>
+    <meta name="description" content="20대 여성을 위한 감성 MBTI 심리테스트">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <!-- 시작 페이지 -->
+        <section id="start-page" class="page active">
+            <h1>나의 퍼스널 감성 유형 찾기</h1>
+            <p class="subtitle">나의 내면은 어떤 색채를 띠고 있을까?</p>
+            <button id="start-btn" class="glass-btn primary-btn">테스트 시작하기</button>
+        </section>
+
+        <!-- 질문 페이지 -->
+        <section id="question-page" class="page">
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <h2 id="question-text" class="question-text">질문이 여기에 표시됩니다.</h2>
+            <div class="options-container">
+                <button class="glass-btn option-btn" data-index="0">옵션 A</button>
+                <button class="glass-btn option-btn" data-index="1">옵션 B</button>
+            </div>
+        </section>
+
+        <!-- 로딩 페이지 -->
+        <section id="loading-page" class="page">
+            <h2>나만의 감성 색채를 분석하는 중...</h2>
+            <div class="spinner"></div>
+        </section>
+
+        <!-- 결과 페이지 -->
+        <section id="result-page" class="page">
+            <h2 id="result-title" class="result-title">따뜻한 햇살 같은 리더</h2>
+            <div class="result-card">
+                <div class="image-placeholder">
+                    <!-- 추후 일러스트 추가 공간 -->
+                    <span id="result-emoji" class="result-emoji">☀️</span>
+                </div>
+                <h3 id="result-subtitle" class="result-subtitle">ENFJ</h3>
+                <p id="result-description" class="result-description">주변을 밝히는 에너지, 사람을 좋아함</p>
+                
+                <div class="result-details">
+                    <h4>✨ 당신의 매력 포인트</h4>
+                    <ul id="result-points">
+                        <li>매력 포인트 1</li>
+                        <li>매력 포인트 2</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <button id="restart-btn" class="glass-btn secondary-btn">다시 해보기</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
